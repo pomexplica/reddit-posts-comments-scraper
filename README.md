@@ -58,6 +58,10 @@ claude mcp add reddit-posts-comments "https://mcp.apify.com?tools=pomlabs/reddit
 - [Subreddit moderator list, rules and settings](https://apify.com/pomlabs/reddit-posts-comments-scraper/examples/subreddit-moderator-list)
 - [See deleted Reddit comments by user (hidden profiles too)](https://apify.com/pomlabs/reddit-posts-comments-scraper/examples/see-deleted-reddit-comments-by-user)
 
+## Support, feedback and requests
+
+Questions, bug reports, complaints, feature requests, or an idea for a new tool? Email us at **pomexplica+support@gmail.com**, in any language. We read our inbox every day and answer every message. Suggestions and feedback of every kind are welcome: tell us what you need and we will look into it.
+
 ## More Actors by Pom Labs
 
 - [YouTube Transcript Scraper: Translate, No Login · $3/1K](https://apify.com/pomlabs/youtube-transcript-scraper?utm_source=github&utm_medium=readme&utm_campaign=reddit-posts-comments-scraper)
